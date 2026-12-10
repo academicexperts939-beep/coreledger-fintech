@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoreLedger Fintech</title>
+<meta name="claude:search" content="Company website for CoreLedger Fintech, a payments and fintech company founded in 2007 offering payment processing, merchant acquiring, POS, e-commerce, logistics and market data on one ledger. Visitors explore the solutions, the transaction, order, inventory and shipment data model, plan a setup and contact sales. Cobalt and white engineering-datasheet look with a large ledger growth chart, like a payments platform homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a confident payments company talking to merchants, finance teams and engineers
+   IDEA an engineering datasheet for a ledger: every product specified like a part, with tables, history and refresh
+   PICTURE a large stacked chart of records on the ledger by year, 2007 to 2026, one band per table
+   COLOUR white ground, black ink, cobalt #1240e0 title strip and lead marks, pale #eef2ff zones
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT laptop: title strip across, chart full width beneath with platform panel at right; phone: title, chart, panel stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf6);--mute:light-dark(#4a5162,#a3abc2);--co:light-dark(#1240e0,#3a5cf0);--co2:light-dark(#0b2a9c,#2a4ad8);--pale:light-dark(#eef2ff,#121a35);--line:light-dark(#d5dbec,#243054);--card:light-dark(#ffffff,#0f1428);--onco:#ffffff;--c1:light-dark(#1240e0,#6a88ff);--c2:light-dark(#4f74f0,#4566ea);--c3:light-dark(#93abf7,#2f4fcc);--c4:light-dark(#c9d6fb,#1f3594)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.pale{background:var(--pale)}
+.cob{background:var(--co);color:var(--onco)}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.cob .lead{color:#dfe6ff}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:36px}
+nav{position:sticky;top:0;z-index:10;background:var(--co);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+.links a{text-decoration:none;opacity:.88;padding:8px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:6px;font:600 15px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.solid{background:var(--co);color:#fff}
+.btn.solid:hover{background:var(--co2)}
+.btn.ghost{border-color:currentColor;background:transparent;color:inherit}
+.btn.white{background:#fff;color:#0b2a9c}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #ffb800;outline-offset:2px}
+.hero{background:var(--co);color:#fff;padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-bottom:36px}
+.hero .lead{color:#dfe6ff;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.25);border-radius:8px;overflow:hidden}
+.facts div{background:var(--co);padding:16px 18px}
+.facts b{display:block;font:600 clamp(26px,3vw,34px)/1.1 "Space Grotesk",sans-serif;white-space:nowrap}
+.facts span{font-size:14px;color:#dfe6ff}
+.sheet{background:var(--card);color:var(--ink);border-radius:10px 10px 0 0;display:grid;grid-template-columns:minmax(0,1fr) 300px;border:1px solid var(--line);border-bottom:0}
+.chart{padding:22px 22px 10px;border-right:1px solid var(--line)}
+.chart h3{font-size:18px}
+.chart .sub{font-size:14px;color:var(--mute);margin-top:4px}
+.fig{position:relative;min-height:340px;margin-top:10px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:8px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.spec{padding:22px;display:flex;flex-direction:column;gap:14px}
+.spec dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 14px;font-size:14px}
+.spec dt{color:var(--mute)}
+.spec dd{margin:0;font-weight:500}
+.note{font-size:13px;color:var(--mute)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card p{color:var(--mute);font-size:15px;margin-top:8px}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--co);background:var(--pale);border-radius:4px;padding:2px 8px;margin-bottom:12px}
+:root[data-theme=dark] .tag{color:#9db1ff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--co);border-color:var(--co);color:#fff}
+.schema{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--pale)}
+td code{font:500 13px ui-monospace,Consolas,monospace;color:var(--co)}
+.src{display:flex;gap:14px;align-items:flex-start}
+.src svg{flex:none;width:40px;height:40px}
+.req{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #fff}
+.req div{padding:22px 22px 4px 0}
+.req b{display:block;font:600 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif;margin-bottom:10px}
+.req p{color:#dfe6ff;font-size:15px}
+.build{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+fieldset{border:0;margin:0 0 18px;padding:0}
+legend{font-weight:600;margin-bottom:8px}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);cursor:pointer;font-size:15px}
+.chk input{width:18px;height:18px;accent-color:var(--co)}
+select,input[type=text],input[type=email],textarea{width:100%;font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.out{background:var(--co);color:#fff;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.out .big{font:600 clamp(30px,4vw,44px)/1.05 "Space Grotesk",sans-serif}
+.out ul{margin:0;padding-left:18px;color:#dfe6ff;font-size:15px}
+.time{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:2px solid var(--co)}
+.time div{padding:16px 16px 0 0;position:relative}
+.time div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--co)}
+.time b{font:600 24px "Space Grotesk",sans-serif;color:var(--co)}
+:root[data-theme=dark] .time b{color:#9db1ff}
+.time p{font-size:15px;color:var(--mute);margin-top:4px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps .card h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--co);color:#fff;font-size:15px;margin-right:10px;vertical-align:2px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.form .full{grid-column:1/-1}
+.ok{display:none;background:var(--pale);border:1px solid var(--co);border-radius:8px;padding:14px;font-size:15px}
+footer{background:#06081a;color:#b8c0dc;font-size:15px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+footer a{display:block;text-decoration:none;padding:3px 0}
+footer a:hover{color:#fff}
+footer .base{border-top:1px solid #222a4a;margin-top:32px;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px}
+@media(max-width:1000px){.grid4,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.time{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}.sheet{grid-template-columns:minmax(0,1fr)}.chart{border-right:0;border-bottom:1px solid var(--line)}.spec dl{grid-template-columns:repeat(2,auto minmax(0,1fr))}}
+@media(max-width:760px){.hero .top,.head,.schema,.build,.grid3{grid-template-columns:minmax(0,1fr)}footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid4,.steps,.req,.form{grid-template-columns:minmax(0,1fr)}.time{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}.spec dl{grid-template-columns:auto minmax(0,1fr)}.fig{min-height:280px}table{font-size:13px}th,td{padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grow{animation:none!important}}
+@keyframes grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.grow{animation:grow 1.4s cubic-bezier(.3,.7,.2,1) both}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="5" fill="#fff"/><path d="M7 9h14M7 14h14M7 19h9" stroke="#1240e0" stroke-width="2.4" stroke-linecap="round"/><path d="M19 17l2.5 2.5L19 22" stroke="#1240e0" stroke-width="2" fill="none" stroke-linecap="round"/></svg>CoreLedger Fintech</a>
+    <div class="links"><a href="#solutions">Solutions</a><a href="#platform">Platform</a><a href="#fit">Who we serve</a><a href="#plan">Plan your setup</a><a href="#about">About</a><a href="#security">Security</a></div>
+    <a class="btn white" href="#contact">Talk to sales</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Payments, commerce and logistics on one ledger since 2007</h1>
+        <p class="lead">CoreLedger Fintech processes payments, acquires merchants and runs the POS, e-commerce, logistics and market-data systems behind them. Every transaction, order, inventory movement and shipment lands on one ledger, with years of history on a consistent schema, refreshed as it happens.</p>
+        <div class="acts"><a class="btn white" href="#plan">Plan your setup</a><a class="btn ghost" href="#solutions">Explore solutions</a></div>
+      </div>
+      <div class="facts" aria-label="Company at a glance">
+        <div><b>2007</b><span>Founded as a payment processor</span></div>
+        <div><b>6 lines</b><span>Of business on one platform</span></div>
+        <div><b>3–5+ yrs</b><span>Of history kept for every merchant</span></div>
+        <div><b>Real time</b><span>Ledger updates, with daily reconciliation</span></div>
+      </div>
+    </div>
+    <div class="sheet">
+      <div class="chart">
+        <h3>Every year since 2007, more of commerce runs through the ledger</h3>
+        <p class="sub">Records on the CoreLedger ledger, by year and table</p>
+        <div class="fig" id="fig"><svg id="hs" role="img" aria-label="Stacked area chart of ledger records by table, 2007 to 2026"></svg></div>
+        <div class="key" id="key"></div>
+      </div>
+      <aside class="spec" aria-label="Platform at a glance">
+        <h3>The CoreLedger platform</h3>
+        <dl>
+          <dt>Accept</dt><dd>Cards, wallets, bank transfers, in store and online</dd>
+          <dt>Settle</dt><dd>Daily payouts in multiple currencies</dd>
+          <dt>Sell</dt><dd>POS terminals and e-commerce storefronts</dd>
+          <dt>Ship</dt><dd>Fulfilment and carrier tracking</dd>
+          <dt>Report</dt><dd>API, webhooks and warehouse sync</dd>
+          <dt>History</dt><dd>3–5+ years on one schema</dd>
+        </dl>
+        <a class="btn solid" href="#contact">Book a demo</a>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="solutions">
+  <div class="wrap">
+    <div class="head">
+      <h2>Six businesses, built to work as one</h2>
+      <p class="lead">Use one product or all six. Because they share a ledger, a card payment, the order behind it, the stock it moved and the parcel it shipped are always linked.</p>
+    </div>
+    <div class="grid3" id="srcs"></div>
+  </div>
+</section>
+
+<section class="band pale" id="platform">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four ledger tables, one consistent schema across every year</h2>
+      <p class="lead">Transactions, orders, inventory and shipments keep the same columns and keys from your first day on CoreLedger to today, so your finance, risk and engineering teams never remap. Pick a table to see its fields.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="schema">
+      <div class="card scroll" style="padding:0"><table id="cols"><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody></tbody></table></div>
+      <div class="card" id="tinfo"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cob" id="standard">
+  <div class="wrap">
+    <div class="head">
+      <h2>What every CoreLedger account gets</h2>
+      <p class="lead">These three standards apply to every merchant and partner, from a single shop to a national network.</p>
+    </div>
+    <div class="req">
+      <div><b>3–5+ years</b><p>Of continuous history kept online, with no missing months, for audits, models and year-on-year reporting.</p></div>
+      <div><b>One schema</b><p>Consistent fields, types and keys across your whole history, versioned and documented when they change.</p></div>
+      <div><b>Ongoing refresh</b><p>Real-time events through webhooks, plus daily, weekly or monthly exports to your warehouse.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fit">
+  <div class="wrap">
+    <div class="head">
+      <h2>Built for accounting, embedded finance and infrastructure platforms</h2>
+      <p class="lead">Beyond merchants, CoreLedger powers the platforms that serve them, through APIs that expose the same ledger we run on.</p>
+    </div>
+    <div class="grid3" id="fits"></div>
+  </div>
+</section>
+
+<section class="band pale" id="plan">
+  <div class="wrap">
+    <div class="head">
+      <h2>Plan your setup</h2>
+      <p class="lead">Choose your business type and the products you need. The summary updates as you go and is carried into the contact form below.</p>
+    </div>
+    <div class="build">
+      <form class="card" id="bf" onsubmit="return false">
+        <fieldset><legend><label for="biz">Your business</label></legend>
+          <select id="biz"><option>Retailer or merchant</option><option>E-commerce brand</option><option>Accounting platform</option><option>Embedded finance provider</option><option>Infrastructure platform</option><option>Logistics company</option></select>
+        </fieldset>
+        <fieldset><legend>Products</legend><div class="chk" id="bs"></div></fieldset>
+        <fieldset><legend><label for="vol">Monthly card volume</label></legend>
+          <select id="vol"><option>Under $100k</option><option selected>$100k to $1M</option><option>$1M to $10M</option><option>Over $10M</option></select>
+        </fieldset>
+        <fieldset style="margin:0"><legend><label for="fmt">Where you want your data</label></legend>
+          <select id="fmt"><option>Dashboard only</option><option>REST API and webhooks</option><option>Snowflake</option><option>BigQuery</option><option>Accounting software sync</option></select>
+        </fieldset>
+      </form>
+      <div class="out" aria-live="polite">
+        <p>Your CoreLedger setup</p>
+        <div class="big" id="span"></div>
+        <ul id="sum"></ul>
+        <p class="note" style="color:#dfe6ff">Pricing depends on volume, products and payment methods. We reply with a quote and an onboarding plan.</p>
+        <div class="acts" style="margin-top:auto"><a class="btn white" href="#contact" id="use">Send this plan</a><button class="btn ghost" type="button" id="rst">Reset</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="head"><h2>Live in weeks, not quarters</h2><p class="lead">A typical merchant or platform goes from first call to first payment in a few weeks.</p></div>
+    <div class="steps">
+      <div class="card"><h3>Scope</h3><p>We map your sales channels, payment methods, stock and shipping flows.</p></div>
+      <div class="card"><h3>Onboard</h3><p>Verify your business, set up merchant accounts and payout schedules.</p></div>
+      <div class="card"><h3>Integrate</h3><p>Connect terminals, storefront, warehouse and accounting through our API.</p></div>
+      <div class="card"><h3>Go live</h3><p>Take payments, ship orders and see it all reconcile on one ledger.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="about">
+  <div class="wrap">
+    <div class="head"><h2>Keeping the ledger since 2007</h2><p class="lead">CoreLedger Fintech started by processing card payments for a handful of merchants and grew one line of business at a time.</p></div>
+    <div class="time" id="time"></div>
+  </div>
+</section>
+
+<section class="band" id="security">
+  <div class="wrap">
+    <div class="head"><h2>Secure by design, documented to the field</h2><p class="lead">Money and records move under controls your auditors can follow.</p></div>
+    <div class="grid4">
+      <div class="card"><span class="tag">Privacy</span><h3>Tokenised card data</h3><p>Card numbers are tokenised at capture and never reach your systems or reports.</p></div>
+      <div class="card"><span class="tag">Accuracy</span><h3>Reconciled daily</h3><p>Every payout is matched to transactions, fees and chargebacks before it settles.</p></div>
+      <div class="card"><span class="tag">Audit</span><h3>Versioned schema</h3><p>Every field has a definition, a first-seen date and a change log you can read.</p></div>
+      <div class="card"><span class="tag">Control</span><h3>Role-based access</h3><p>Granular permissions and full activity logs for every user and API key.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cob">
+  <div class="wrap head" style="margin-bottom:0">
+    <h2>Run payments, sales, stock and shipping on one ledger</h2>
+    <div><p class="lead">Talk to our team about moving your processing, POS, storefront or logistics to CoreLedger, or building your platform on our API.</p><div class="acts"><a class="btn white" href="#contact">Talk to sales</a><a class="btn ghost" href="#platform">See the data model</a></div></div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="head"><h2>Talk to the CoreLedger team</h2><p class="lead">Tell us about your business. We reply within one business day.</p></div>
+    <form class="card form" id="cf" novalidate>
+      <div><label for="nm">Name</label><input type="text" id="nm" autocomplete="name" required></div>
+      <div><label for="em">Work email</label><input type="email" id="em" autocomplete="email" required></div>
+      <div><label for="co">Company</label><input type="text" id="co" autocomplete="organization"></div>
+      <div><label for="role">I’m interested in</label><select id="role"><option>Payments for my business</option><option>Building on the CoreLedger API</option><option>Partnerships</option><option>Support</option><option>Careers</option></select></div>
+      <div class="full"><label for="msg">Message</label><textarea id="msg"></textarea></div>
+      <div class="full acts" style="margin-top:0"><button class="btn solid" type="submit">Prepare message</button></div>
+      <div class="full ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>CoreLedger Fintech</h3><p>Payment processing, merchant acquiring, POS, e-commerce, logistics and market data on one ledger. Since 2007.</p></div>
+      <div><h3>Solutions</h3><a href="#solutions">Payment processing</a><a href="#solutions">Merchant acquiring</a><a href="#solutions">POS</a><a href="#solutions">E-commerce</a><a href="#solutions">Logistics</a><a href="#solutions">Market data</a></div>
+      <div><h3>Company</h3><a href="#about">About</a><a href="#fit">Who we serve</a><a href="#security">Security</a><a href="#how">Getting started</a></div>
+      <div><h3>Contact</h3><a href="#contact">Talk to sales</a></div>
+    </div>
+    <div class="base"><span>© 2007–2026 CoreLedger Fintech</span><span>Payments, commerce and logistics on one ledger</span></div>
+  </div>
+</footer>
+
+<script>
+{
+const T=[
+ {n:'Transactions',c:'--c1',from:2007,base:.6,g:.24,d:'Authorisations, captures, refunds and chargebacks from every card, wallet and terminal.',use:'Reconciliation, cash-flow forecasting, fraud and risk scoring.',cols:[['txn_id','string','Unique transaction key'],['merchant_id','string','Merchant account'],['mcc','char(4)','Merchant category code'],['event_type','enum','auth, capture, refund, chargeback'],['amount_minor','int64','Amount in minor units'],['currency','char(3)','ISO 4217 code'],['card_brand','string','Network brand; card number tokenised'],['channel','enum','card-present, e-commerce, in-app'],['event_ts','timestamp','UTC event time'],['settled_date','date','Settlement date']]},
+ {n:'Orders',c:'--c2',from:2009,base:.35,g:.26,d:'Order headers and line items from CoreLedger POS and e-commerce storefronts.',use:'Revenue recognition, demand forecasting, basket analysis.',cols:[['order_id','string','Unique order key'],['merchant_id','string','Joins to transactions'],['txn_id','string','Linked payment'],['sku','string','Product code'],['quantity','int32','Units ordered'],['unit_price_minor','int64','Price in minor units'],['discount_minor','int64','Discounts applied'],['tax_minor','int64','Tax charged'],['order_ts','timestamp','UTC order time'],['status','enum','placed, fulfilled, cancelled, returned']]},
+ {n:'Inventory',c:'--c3',from:2012,base:.2,g:.25,d:'Daily stock positions and movements by store, warehouse and SKU.',use:'Inventory financing, working capital, stock-out alerts.',cols:[['snapshot_date','date','Position date'],['merchant_id','string','Joins to orders'],['location_id','string','Store or warehouse'],['sku','string','Joins to order lines'],['on_hand','int32','Units on hand'],['on_order','int32','Units inbound'],['unit_cost_minor','int64','Landed cost'],['movement','enum','receipt, sale, transfer, adjustment']]},
+ {n:'Shipments',c:'--c4',from:2014,base:.15,g:.27,d:'Parcel and freight events from CoreLedger logistics and carrier partners.',use:'Delivery promises, freight cost control, revenue timing.',cols:[['shipment_id','string','Unique shipment key'],['order_id','string','Joins to orders'],['carrier','string','Carrier name'],['service_level','string','Ground, express, freight'],['origin_region','string','Region code'],['dest_region','string','Region code'],['weight_g','int32','Weight in grams'],['event','enum','label, pickup, in transit, delivered, exception'],['event_ts','timestamp','UTC event time']]}];
+const S=[['Payment processing','Authorise, capture and settle cards, wallets and bank transfers with daily payouts.','M6 20h28M6 14h28v14H6zM10 24h8'],['Merchant acquiring','Merchant accounts, underwriting, interchange-plus pricing and chargeback handling.','M8 30V14l12-6 12 6v16M14 30v-9h12v9'],['Point of sale','Countertop and mobile terminals with tipping, receipts and offline mode.','M10 6h20v14H10zM8 24h24v10H8zM14 28h4M22 28h4'],['E-commerce platform','Hosted storefronts, checkout and subscriptions linked to the same ledger.','M6 8h5l4 16h16l3-11H13M16 31a2 2 0 1 0 0.1 0M28 31a2 2 0 1 0 0.1 0'],['Logistics','Fulfilment, multi-carrier labels and live tracking for every order.','M4 12h20v14H4zM24 17h7l5 5v4H24M10 30a3 3 0 1 0 0.1 0M30 30a3 3 0 1 0 0.1 0'],['Market data','FX rates, reference prices and sector benchmarks built into reporting.','M6 32V8M6 32h28M10 26l7-8 6 5 9-12']];
+const F=[['Accounting platforms','Books that close themselves.','Sync transactions, fees, refunds, payouts and inventory into general ledgers with every entry already matched to its source.'],['Embedded finance','Lending and payouts inside your product.','Offer cash advances, inventory financing and instant payouts, underwritten on years of real payment and order history.'],['Infrastructure platforms','Payments rails you can build on.','Use our processing, ledger and webhooks as the payments layer of your own platform, with sandbox data that behaves like production.']];
+const H=[[2007,'Founded as a card payment processor.'],[2009,'Merchant acquiring and first e-commerce checkout.'],[2012,'POS terminals and inventory tracking launch.'],[2014,'Logistics and shipment tracking join the ledger.'],[2019,'Public API for accounting and embedded finance.'],[2026,'Six lines of business on one ledger.']];
+const $=s=>document.querySelector(s);
+const Y0=2007,Y1=2026,yrs=[];for(let y=Y0;y<=Y1;y++)yrs.push(y);
+const val=(t,y)=>y<t.from?0:+(t.base*Math.pow(1+t.g,y-t.from)).toFixed(2);
+$('#key').innerHTML=T.map(t=>`<span><i style="background:var(${t.c})"></i>${t.n}</span>`).join('');
+const s=$('#hs'),fig=$('#fig');let first=true;
+const draw=()=>{const W=fig.clientWidth,H2=fig.clientHeight;if(!W)return;const m={l:40,r:16,t:14,b:28},w=W-m.l-m.r,h=H2-m.t-m.b;
+ const tot=yrs.map(y=>T.reduce((a,t)=>a+val(t,y),0)),max=Math.ceil(Math.max(...tot)/20)*20;
+ const x=y=>m.l+(y-Y0)/(Y1-Y0)*w,yv=v=>m.t+h-v/max*h;
+ let acc=yrs.map(()=>0),paths='';
+ T.forEach(t=>{const lo=acc.slice();acc=acc.map((a,i)=>a+val(t,yrs[i]));
+  const top=yrs.map((y,i)=>`${x(y).toFixed(1)},${yv(acc[i]).toFixed(1)}`),bot=yrs.map((y,i)=>`${x(y).toFixed(1)},${yv(lo[i]).toFixed(1)}`).reverse();
+  paths=`<polygon points="${top.concat(bot).join(' ')}" fill="var(${t.c})"/>`+paths;});
+ let g='';for(let v=0;v<=max;v+=20){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${yv(v)}" y2="${yv(v)}" stroke="var(--line)"/>`}
+ const step=W<520?6:3;let ax='';yrs.forEach(y=>{if(((y-Y0)%step===0&&Y1-y>=step/2+1)||y===Y1)ax+=`<text x="${x(y)}" y="${H2-6}" text-anchor="${y===Y1?'end':'middle'}">${W<520&&y!==Y0&&y!==Y1?"'"+String(y).slice(2):y}</text>`});
+ const last=tot[tot.length-1];
+ s.innerHTML=g+`<g class="${first?'grow':''}">${paths}</g>`+ax+`<circle cx="${x(Y1)}" cy="${yv(last)}" r="5" fill="var(--ink)"/><text x="${x(Y1)-10}" y="${yv(last)+4}" text-anchor="end" style="fill:var(--ink);font-weight:600;font-size:15px">${Y1}</text>`;
+ first=false;};
+const ro=new ResizeObserver(draw);ro.observe(fig);
+let cur=0;
+const showT=i=>{cur=i;const t=T[i];
+ $('#tabs').innerHTML=T.map((x,j)=>`<button role="tab" type="button" aria-selected="${j===i}" data-i="${j}">${x.n}</button>`).join('');
+ $('#cols tbody').innerHTML=t.cols.map(c=>`<tr><td><code>${c[0]}</code></td><td>${c[1]}</td><td>${c[2]}</td></tr>`).join('');
+ $('#tinfo').innerHTML=`<span class="tag">${t.n} table</span><h3>${t.d}</h3><p><b>On the ledger since:</b> ${t.from}</p><p><b>Used for:</b> ${t.use}</p><p><b>Keys:</b> joins to the other tables through merchant, order and transaction IDs.</p><p><b>Access:</b> dashboard, REST API, webhooks and warehouse sync.</p>`;};
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showT(+b.dataset.i)});
+$('#tabs').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){showT((cur+(e.key==='ArrowRight'?1:T.length-1))%T.length);$('#tabs [aria-selected=true]').focus()}});
+showT(0);
+const ic=p=>`<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="var(--co)"/><path d="${p}" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+$('#srcs').innerHTML=S.map(x=>`<div class="card src">${ic(x[2])}<div><h3>${x[0]}</h3><p>${x[1]}</p></div></div>`).join('');
+$('#fits').innerHTML=F.map(x=>`<div class="card"><span class="tag">${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('');
+$('#time').innerHTML=H.map(x=>`<div><b>${x[0]}</b><p>${x[1]}</p></div>`).join('');
+const KEY='cl-plan',def={b:'Retailer or merchant',p:['Payment processing','Point of sale'],v:'$100k to $1M',f:'Dashboard only'};
+let st=def;try{st=Object.assign({},def,JSON.parse(localStorage.getItem(KEY)||'{}'));if(!Array.isArray(st.p))st.p=def.p}catch(e){}
+$('#bs').innerHTML=S.map(x=>`<label><input type="checkbox" name="bs" value="${x[0]}">${x[0]}</label>`).join('');
+const load=()=>{document.querySelectorAll('[name=bs]').forEach(c=>c.checked=st.p.includes(c.value));$('#biz').value=st.b;$('#vol').value=st.v;$('#fmt').value=st.f;};
+const text=()=>`Setup request: ${st.b}; products: ${st.p.join(', ')||'not chosen yet'}; monthly card volume ${st.v}; data delivered to ${st.f}.`;
+const upd=()=>{st={b:$('#biz').value,p:[...document.querySelectorAll('[name=bs]:checked')].map(c=>c.value),v:$('#vol').value,f:$('#fmt').value};
+ try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}
+ $('#span').textContent=`${st.p.length} of 6 products`;
+ $('#sum').innerHTML=[`<li>${st.b}</li>`,`<li>${st.p.length?st.p.join(', '):'Choose at least one product'}</li>`,`<li>${st.v} in monthly card volume</li>`,`<li>Data in ${st.f}, with 3–5+ years of history kept</li>`].join('');};
+$('#bf').addEventListener('input',upd);$('#bf').addEventListener('change',upd);
+$('#rst').addEventListener('click',()=>{st=def;load();upd()});
+$('#use').addEventListener('click',()=>{$('#role').value=/platform|provider/i.test(st.b)?'Building on the CoreLedger API':'Payments for my business';$('#msg').value=text()});
+load();upd();
+$('#cf').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');const nm=$('#nm').value.trim(),em=$('#em').value.trim();
+ ok.style.display='block';
+ if(!nm||!/^\S+@\S+\.\S+$/.test(em)){ok.textContent='Please add your name and a valid work email.';return}
+ ok.textContent=`Thanks, ${nm}. Online enquiries are not connected yet, so this message has not been sent. Please contact your CoreLedger representative.`;});
+}
+</script>
+</body>
+</html>
